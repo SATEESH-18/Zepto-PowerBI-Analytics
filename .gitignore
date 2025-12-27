@@ -1,0 +1,10 @@
+# Ignore Power BI files (large size)
+*.pbix
+*.pbit
+
+# Ignore temporary files
+*.tmp
+*.log
+
+# Ignore system files
+.DS_Store

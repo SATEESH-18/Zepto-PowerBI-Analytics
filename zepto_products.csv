@@ -1,0 +1,501 @@
+Product_ID,Category,Subcategory,Selling_Price,Cost_Price
+1,Bakery,Regular,49.92,83.27
+2,Dairy,Regular,90.91,11.47
+3,Snacks,Premium,83.9,211.76
+4,Beverages,Premium,349.84,24.15
+5,Bakery,Premium,425.33,164.45
+6,Snacks,Regular,379.82,289.02
+7,Snacks,Regular,34.63,41.75
+8,Fruits,Premium,436.26,269.4
+9,Snacks,Regular,189.99,297.53
+10,Dairy,Premium,210.64,27.84
+11,Personal Care,Premium,70.34,266.04
+12,Bakery,Premium,373.95,159.66
+13,Snacks,Regular,107.5,272.89
+14,Fruits,Regular,290.7,175.68
+15,Dairy,Premium,423.54,202.01
+16,Vegetables,Premium,62.82,167.7
+17,Personal Care,Premium,276.96,260.7
+18,Personal Care,Premium,131.94,222.83
+19,Bakery,Regular,184.6,161.17
+20,Personal Care,Regular,247.51,261.77
+21,Snacks,Premium,190.45,81.13
+22,Fruits,Premium,331.43,55.63
+23,Personal Care,Regular,250.2,56.52
+24,Personal Care,Regular,300.42,106.86
+25,Vegetables,Premium,373.67,79.22
+26,Vegetables,Premium,287.72,279.73
+27,Beverages,Premium,301.54,40.69
+28,Dairy,Regular,290.94,212.71
+29,Snacks,Regular,201.81,64.87
+30,Personal Care,Regular,181.97,265.67
+31,Personal Care,Premium,451.83,288.78
+32,Fruits,Premium,311.63,144.99
+33,Beverages,Regular,137.29,264.93
+34,Dairy,Regular,259.16,11.49
+35,Beverages,Premium,178.57,247.78
+36,Bakery,Regular,468.17,76.3
+37,Dairy,Regular,23.62,273.52
+38,Personal Care,Premium,128.16,10.32
+39,Personal Care,Regular,195.37,171.29
+40,Dairy,Premium,254.15,229.42
+41,Personal Care,Premium,428.39,85.02
+42,Snacks,Premium,62.19,66.01
+43,Dairy,Premium,406.82,34.39
+44,Beverages,Premium,46.71,104.67
+45,Dairy,Premium,424.31,172.35
+46,Personal Care,Premium,44.79,43.59
+47,Snacks,Regular,28.76,119.24
+48,Snacks,Premium,354.54,12.63
+49,Bakery,Premium,498.68,247.42
+50,Beverages,Regular,450.37,47.25
+51,Vegetables,Regular,296.48,92.17
+52,Vegetables,Regular,460.35,15.34
+53,Dairy,Premium,22.54,135.35
+54,Bakery,Regular,488.03,253.64
+55,Fruits,Premium,255.56,123.72
+56,Dairy,Premium,366.99,62.05
+57,Bakery,Premium,414.01,228.57
+58,Beverages,Premium,364.86,238.75
+59,Beverages,Regular,276.82,60.39
+60,Beverages,Regular,248.78,233.55
+61,Beverages,Premium,422.52,284.72
+62,Beverages,Premium,118.44,58.25
+63,Bakery,Premium,484.64,233.59
+64,Bakery,Regular,361.26,215.49
+65,Snacks,Premium,115.76,147.34
+66,Vegetables,Premium,373.4,26.8
+67,Personal Care,Regular,274.32,31.66
+68,Beverages,Regular,359.47,257.2
+69,Fruits,Premium,388.53,297.14
+70,Personal Care,Regular,61.9,206.06
+71,Bakery,Regular,262.93,139.33
+72,Fruits,Premium,467.37,197.8
+73,Fruits,Regular,173.91,182.37
+74,Fruits,Premium,305.06,121.25
+75,Snacks,Regular,197.23,29.03
+76,Bakery,Premium,238.05,248.24
+77,Fruits,Premium,283.33,117.83
+78,Beverages,Premium,283.48,247.45
+79,Dairy,Regular,116.83,83.23
+80,Fruits,Premium,348.59,10.3
+81,Snacks,Regular,62.18,56.09
+82,Personal Care,Premium,86.64,145.88
+83,Bakery,Premium,21.3,283.85
+84,Snacks,Regular,76.01,39.64
+85,Fruits,Premium,247.12,257.72
+86,Bakery,Premium,310.93,162.84
+87,Dairy,Regular,401.26,249.52
+88,Fruits,Premium,71.22,96.53
+89,Snacks,Premium,428.35,253.58
+90,Vegetables,Premium,378.07,234.12
+91,Beverages,Premium,216.09,76.72
+92,Personal Care,Regular,467.81,48.09
+93,Snacks,Regular,495.65,261.74
+94,Bakery,Premium,118.4,289.34
+95,Fruits,Regular,202.03,19.08
+96,Beverages,Premium,464.7,222.07
+97,Fruits,Regular,366.37,273.76
+98,Bakery,Premium,43.09,258.63
+99,Fruits,Premium,395.13,289.71
+100,Vegetables,Premium,417.41,230.43
+101,Beverages,Premium,380.24,138.27
+102,Beverages,Premium,403.78,100.47
+103,Bakery,Premium,416.06,103.02
+104,Personal Care,Regular,109.47,220.08
+105,Vegetables,Premium,133.13,226.29
+106,Snacks,Regular,324.2,68.1
+107,Fruits,Premium,455.78,261.76
+108,Dairy,Regular,171.77,217.33
+109,Fruits,Regular,302.39,173.2
+110,Fruits,Regular,347.83,146.74
+111,Snacks,Premium,236.94,167.54
+112,Fruits,Premium,362.62,56.18
+113,Vegetables,Regular,451.84,69.07
+114,Vegetables,Premium,319.57,36.44
+115,Beverages,Regular,279.09,54.56
+116,Bakery,Premium,230.6,141.57
+117,Personal Care,Regular,297.19,163.8
+118,Dairy,Regular,190.57,15.18
+119,Fruits,Premium,207.91,241.07
+120,Fruits,Regular,275.29,95.31
+121,Snacks,Premium,51.98,274.43
+122,Bakery,Regular,129.93,290.58
+123,Vegetables,Regular,280.57,63.78
+124,Dairy,Premium,227.13,144.01
+125,Beverages,Premium,179.75,10.36
+126,Vegetables,Premium,370.66,183.51
+127,Bakery,Regular,352.98,186.12
+128,Personal Care,Premium,100.03,81.79
+129,Beverages,Regular,441.74,171.94
+130,Personal Care,Regular,257.8,75.41
+131,Snacks,Premium,375.9,56.64
+132,Snacks,Premium,295.11,198.94
+133,Fruits,Regular,498.89,104.52
+134,Personal Care,Regular,381.15,181.18
+135,Bakery,Premium,359.35,135.64
+136,Dairy,Premium,393.71,295.46
+137,Beverages,Premium,88.7,53.38
+138,Vegetables,Premium,118.18,144.73
+139,Bakery,Premium,362.75,207.33
+140,Bakery,Regular,257.11,124.71
+141,Snacks,Regular,382.22,292.66
+142,Personal Care,Regular,69.4,219.35
+143,Fruits,Regular,277.51,200.53
+144,Fruits,Premium,201.83,229.55
+145,Beverages,Premium,239.36,286.27
+146,Snacks,Premium,309.9,273.27
+147,Bakery,Regular,261.1,220.04
+148,Dairy,Regular,279.13,227.26
+149,Snacks,Premium,253.45,52.32
+150,Beverages,Premium,216.3,39.81
+151,Beverages,Regular,390.5,175.56
+152,Snacks,Regular,25.86,15.33
+153,Beverages,Premium,307.25,149.88
+154,Snacks,Premium,291.44,71.0
+155,Vegetables,Regular,363.77,110.34
+156,Snacks,Premium,307.53,234.98
+157,Personal Care,Premium,416.86,282.96
+158,Snacks,Premium,480.36,31.0
+159,Beverages,Regular,184.41,164.93
+160,Personal Care,Regular,129.13,265.93
+161,Beverages,Regular,223.33,33.93
+162,Fruits,Regular,158.21,249.11
+163,Fruits,Regular,315.18,113.76
+164,Personal Care,Regular,457.69,103.41
+165,Vegetables,Regular,86.78,293.47
+166,Fruits,Premium,68.38,68.25
+167,Snacks,Premium,142.89,211.03
+168,Beverages,Premium,368.53,248.22
+169,Fruits,Premium,304.62,21.94
+170,Fruits,Premium,69.06,204.41
+171,Vegetables,Premium,461.0,285.95
+172,Personal Care,Premium,399.24,46.02
+173,Personal Care,Regular,31.05,269.9
+174,Bakery,Regular,332.66,182.49
+175,Vegetables,Premium,390.2,188.82
+176,Snacks,Premium,199.73,187.75
+177,Personal Care,Regular,53.08,96.66
+178,Beverages,Premium,57.11,281.21
+179,Vegetables,Premium,70.04,284.73
+180,Fruits,Regular,423.41,191.34
+181,Beverages,Premium,457.13,237.19
+182,Beverages,Regular,78.95,187.55
+183,Fruits,Premium,133.23,150.48
+184,Vegetables,Regular,99.45,201.64
+185,Fruits,Regular,109.43,170.37
+186,Bakery,Regular,422.0,183.27
+187,Beverages,Premium,179.43,237.31
+188,Dairy,Regular,169.49,149.46
+189,Dairy,Premium,129.15,21.82
+190,Snacks,Premium,311.79,57.56
+191,Personal Care,Premium,202.07,137.2
+192,Fruits,Premium,377.24,220.2
+193,Fruits,Regular,118.68,182.05
+194,Snacks,Regular,398.14,198.59
+195,Snacks,Premium,309.79,148.99
+196,Snacks,Premium,74.85,188.57
+197,Beverages,Regular,218.96,105.42
+198,Bakery,Premium,434.49,146.35
+199,Fruits,Regular,463.02,225.84
+200,Beverages,Premium,243.54,262.83
+201,Snacks,Premium,250.8,135.76
+202,Fruits,Regular,460.86,22.66
+203,Beverages,Premium,301.79,56.89
+204,Bakery,Regular,35.77,16.05
+205,Beverages,Premium,458.12,199.45
+206,Bakery,Premium,139.15,106.37
+207,Snacks,Premium,297.26,167.32
+208,Bakery,Regular,99.45,153.05
+209,Fruits,Premium,36.26,33.64
+210,Snacks,Premium,169.51,126.95
+211,Fruits,Premium,394.64,73.96
+212,Dairy,Premium,153.24,131.34
+213,Vegetables,Regular,125.65,69.04
+214,Bakery,Regular,122.09,253.73
+215,Vegetables,Premium,267.28,60.52
+216,Vegetables,Regular,488.26,288.63
+217,Bakery,Premium,240.31,130.61
+218,Snacks,Premium,287.51,255.41
+219,Dairy,Premium,433.1,192.34
+220,Fruits,Regular,276.83,223.25
+221,Beverages,Regular,108.54,232.64
+222,Fruits,Regular,163.81,156.41
+223,Beverages,Regular,168.77,167.56
+224,Fruits,Regular,210.71,159.06
+225,Bakery,Regular,224.86,180.54
+226,Dairy,Regular,403.9,18.52
+227,Beverages,Regular,187.71,124.7
+228,Personal Care,Regular,244.75,185.79
+229,Snacks,Premium,319.99,183.34
+230,Fruits,Regular,201.31,239.96
+231,Fruits,Regular,421.55,199.95
+232,Beverages,Regular,301.98,297.72
+233,Snacks,Regular,161.14,92.32
+234,Snacks,Regular,362.75,114.15
+235,Bakery,Regular,273.27,121.32
+236,Personal Care,Regular,276.54,145.09
+237,Bakery,Regular,250.92,252.44
+238,Bakery,Regular,258.57,78.38
+239,Bakery,Regular,387.37,235.04
+240,Bakery,Regular,69.43,127.54
+241,Bakery,Premium,180.49,184.54
+242,Dairy,Premium,56.24,193.44
+243,Snacks,Regular,381.56,118.13
+244,Bakery,Regular,150.7,158.66
+245,Snacks,Premium,450.77,129.78
+246,Snacks,Regular,272.76,30.05
+247,Vegetables,Premium,404.36,136.78
+248,Dairy,Premium,489.89,38.24
+249,Bakery,Premium,423.1,127.46
+250,Fruits,Premium,436.16,181.95
+251,Beverages,Premium,215.83,178.03
+252,Personal Care,Regular,284.83,202.16
+253,Fruits,Premium,141.87,37.63
+254,Dairy,Regular,114.13,199.12
+255,Beverages,Regular,262.64,100.52
+256,Dairy,Premium,305.62,125.72
+257,Snacks,Premium,182.85,258.82
+258,Beverages,Regular,293.33,12.62
+259,Snacks,Premium,445.98,180.64
+260,Fruits,Premium,287.23,183.63
+261,Fruits,Regular,365.99,125.03
+262,Beverages,Regular,406.55,78.74
+263,Beverages,Premium,494.59,78.06
+264,Bakery,Regular,309.53,266.28
+265,Dairy,Premium,407.29,138.19
+266,Bakery,Premium,482.07,105.96
+267,Dairy,Premium,473.32,140.15
+268,Bakery,Regular,87.72,204.12
+269,Snacks,Regular,215.07,52.27
+270,Beverages,Regular,175.52,140.34
+271,Fruits,Regular,61.72,180.49
+272,Dairy,Regular,323.96,285.09
+273,Dairy,Premium,373.23,83.23
+274,Fruits,Premium,427.1,114.18
+275,Bakery,Premium,78.93,120.01
+276,Dairy,Premium,440.69,185.61
+277,Personal Care,Regular,328.6,113.45
+278,Snacks,Premium,357.89,164.72
+279,Beverages,Regular,457.1,236.72
+280,Fruits,Premium,319.89,214.56
+281,Beverages,Regular,181.22,139.45
+282,Personal Care,Regular,416.05,260.62
+283,Dairy,Premium,194.27,171.86
+284,Dairy,Premium,36.43,166.57
+285,Personal Care,Premium,418.71,19.91
+286,Fruits,Premium,185.69,296.14
+287,Snacks,Regular,391.44,45.66
+288,Vegetables,Premium,194.12,77.03
+289,Fruits,Premium,433.31,24.99
+290,Vegetables,Regular,125.37,195.6
+291,Personal Care,Premium,487.78,75.16
+292,Bakery,Premium,394.28,62.2
+293,Vegetables,Premium,74.83,35.68
+294,Snacks,Premium,291.57,39.96
+295,Bakery,Premium,492.98,179.55
+296,Vegetables,Regular,246.11,209.58
+297,Personal Care,Premium,107.41,125.24
+298,Bakery,Premium,252.69,149.17
+299,Personal Care,Premium,265.98,208.93
+300,Vegetables,Premium,376.01,15.04
+301,Personal Care,Premium,355.45,103.71
+302,Snacks,Regular,213.22,292.2
+303,Vegetables,Premium,124.65,178.23
+304,Vegetables,Regular,329.63,83.73
+305,Vegetables,Regular,222.42,161.3
+306,Fruits,Premium,83.49,109.37
+307,Fruits,Premium,452.27,164.35
+308,Fruits,Premium,351.79,46.47
+309,Snacks,Premium,347.93,48.49
+310,Bakery,Regular,414.84,51.63
+311,Personal Care,Premium,274.24,282.55
+312,Dairy,Premium,411.23,222.54
+313,Vegetables,Premium,259.08,57.09
+314,Personal Care,Premium,52.24,64.62
+315,Vegetables,Premium,214.52,221.94
+316,Snacks,Premium,258.78,55.29
+317,Vegetables,Regular,365.7,78.02
+318,Fruits,Regular,71.16,289.37
+319,Dairy,Premium,87.21,84.04
+320,Beverages,Premium,146.57,201.87
+321,Vegetables,Premium,147.92,293.8
+322,Personal Care,Regular,371.45,118.55
+323,Fruits,Premium,140.35,15.08
+324,Beverages,Regular,323.89,80.8
+325,Dairy,Premium,257.25,250.95
+326,Beverages,Premium,295.18,260.74
+327,Fruits,Premium,422.29,232.87
+328,Bakery,Premium,214.1,42.8
+329,Bakery,Regular,390.04,240.7
+330,Beverages,Regular,222.58,276.42
+331,Snacks,Premium,189.86,184.18
+332,Personal Care,Premium,480.14,282.85
+333,Personal Care,Regular,108.5,249.78
+334,Beverages,Regular,63.36,203.42
+335,Vegetables,Regular,390.07,177.38
+336,Vegetables,Regular,52.76,111.09
+337,Personal Care,Premium,421.8,56.19
+338,Personal Care,Regular,229.85,185.44
+339,Bakery,Premium,459.45,102.25
+340,Snacks,Regular,366.34,261.27
+341,Fruits,Regular,312.99,298.07
+342,Vegetables,Regular,475.67,228.2
+343,Personal Care,Regular,210.39,36.24
+344,Bakery,Regular,477.96,93.72
+345,Dairy,Premium,84.8,41.64
+346,Bakery,Premium,252.2,198.65
+347,Vegetables,Regular,149.56,231.91
+348,Vegetables,Regular,279.12,278.45
+349,Bakery,Premium,97.77,137.07
+350,Fruits,Regular,423.93,271.4
+351,Beverages,Regular,426.28,264.59
+352,Vegetables,Premium,478.51,101.99
+353,Bakery,Regular,94.24,261.98
+354,Personal Care,Regular,319.2,118.94
+355,Bakery,Premium,247.63,96.09
+356,Snacks,Premium,185.3,198.23
+357,Beverages,Premium,188.74,105.23
+358,Dairy,Regular,218.14,192.76
+359,Fruits,Premium,358.36,186.85
+360,Dairy,Premium,307.18,173.4
+361,Beverages,Premium,240.65,120.32
+362,Beverages,Premium,56.45,169.06
+363,Beverages,Premium,57.33,182.98
+364,Dairy,Premium,21.12,168.25
+365,Personal Care,Regular,484.5,138.88
+366,Beverages,Regular,22.52,14.25
+367,Bakery,Premium,69.48,180.25
+368,Dairy,Premium,171.01,58.85
+369,Beverages,Premium,407.57,196.35
+370,Bakery,Regular,481.81,230.21
+371,Personal Care,Regular,399.21,155.13
+372,Snacks,Regular,351.47,167.29
+373,Personal Care,Regular,270.22,285.93
+374,Beverages,Regular,61.62,255.68
+375,Dairy,Regular,479.92,275.13
+376,Vegetables,Regular,384.03,245.99
+377,Beverages,Regular,326.7,41.59
+378,Vegetables,Regular,384.34,53.21
+379,Bakery,Premium,367.57,162.72
+380,Snacks,Premium,325.87,81.36
+381,Fruits,Premium,490.68,148.24
+382,Personal Care,Premium,453.61,124.37
+383,Snacks,Regular,330.4,169.33
+384,Beverages,Regular,352.72,226.59
+385,Vegetables,Premium,44.77,217.49
+386,Personal Care,Regular,341.56,161.16
+387,Vegetables,Premium,41.2,248.49
+388,Dairy,Regular,302.37,134.95
+389,Vegetables,Premium,499.69,270.05
+390,Dairy,Regular,286.79,30.67
+391,Bakery,Regular,247.14,286.85
+392,Personal Care,Premium,170.17,199.86
+393,Personal Care,Regular,77.85,120.22
+394,Fruits,Premium,370.89,67.17
+395,Beverages,Premium,112.45,148.96
+396,Dairy,Premium,75.34,66.42
+397,Fruits,Premium,222.45,58.24
+398,Vegetables,Regular,401.76,189.03
+399,Vegetables,Regular,377.63,161.69
+400,Fruits,Regular,46.34,204.33
+401,Personal Care,Premium,238.47,279.59
+402,Vegetables,Regular,270.77,164.36
+403,Bakery,Premium,329.38,178.47
+404,Bakery,Regular,332.08,35.99
+405,Fruits,Regular,195.05,218.11
+406,Dairy,Regular,289.13,125.97
+407,Dairy,Premium,250.91,293.25
+408,Fruits,Regular,444.8,248.72
+409,Dairy,Regular,274.53,161.52
+410,Personal Care,Premium,231.7,45.73
+411,Personal Care,Regular,214.15,259.23
+412,Dairy,Premium,294.77,241.94
+413,Bakery,Regular,405.91,63.53
+414,Dairy,Premium,278.43,95.63
+415,Personal Care,Premium,337.59,240.09
+416,Snacks,Regular,374.17,63.72
+417,Beverages,Premium,269.68,276.15
+418,Vegetables,Premium,224.87,133.11
+419,Snacks,Premium,440.8,35.24
+420,Dairy,Premium,220.4,246.57
+421,Bakery,Premium,241.73,118.32
+422,Fruits,Premium,495.36,162.68
+423,Dairy,Regular,20.11,42.57
+424,Bakery,Premium,109.03,10.75
+425,Beverages,Premium,204.3,195.02
+426,Dairy,Regular,467.64,159.4
+427,Personal Care,Regular,53.61,182.13
+428,Fruits,Regular,24.55,240.19
+429,Bakery,Regular,45.29,197.52
+430,Bakery,Regular,62.5,60.68
+431,Bakery,Regular,38.05,114.62
+432,Beverages,Regular,250.3,272.71
+433,Dairy,Premium,298.76,233.28
+434,Beverages,Premium,150.41,171.42
+435,Vegetables,Regular,211.18,84.14
+436,Vegetables,Premium,64.02,97.6
+437,Dairy,Premium,181.46,222.27
+438,Personal Care,Premium,270.81,256.84
+439,Beverages,Regular,371.49,204.71
+440,Fruits,Regular,21.61,244.76
+441,Bakery,Premium,244.31,232.33
+442,Bakery,Regular,162.56,53.41
+443,Dairy,Premium,429.35,132.94
+444,Personal Care,Premium,363.47,54.37
+445,Vegetables,Premium,302.77,78.22
+446,Vegetables,Premium,153.09,262.09
+447,Bakery,Regular,456.96,147.14
+448,Dairy,Regular,41.65,165.25
+449,Beverages,Regular,72.54,61.75
+450,Vegetables,Premium,207.98,100.56
+451,Beverages,Regular,79.73,76.77
+452,Personal Care,Premium,479.08,69.79
+453,Vegetables,Regular,403.03,195.01
+454,Vegetables,Premium,144.31,84.5
+455,Snacks,Premium,302.51,193.28
+456,Vegetables,Premium,491.52,26.95
+457,Fruits,Regular,444.42,51.11
+458,Dairy,Regular,308.38,89.62
+459,Dairy,Regular,453.79,183.14
+460,Beverages,Regular,494.81,205.99
+461,Personal Care,Premium,376.81,138.39
+462,Vegetables,Regular,51.19,139.28
+463,Fruits,Regular,212.76,220.11
+464,Beverages,Premium,422.16,14.59
+465,Snacks,Premium,130.67,108.92
+466,Beverages,Premium,418.71,247.43
+467,Beverages,Regular,77.76,184.93
+468,Vegetables,Premium,42.53,107.8
+469,Snacks,Premium,204.36,272.6
+470,Beverages,Premium,37.63,234.06
+471,Fruits,Regular,479.49,86.82
+472,Fruits,Premium,416.58,197.13
+473,Dairy,Regular,404.37,182.77
+474,Snacks,Regular,322.29,126.34
+475,Snacks,Premium,123.84,116.42
+476,Dairy,Premium,268.76,109.63
+477,Beverages,Regular,306.69,188.98
+478,Snacks,Premium,272.02,138.3
+479,Fruits,Premium,144.91,251.24
+480,Fruits,Regular,267.32,204.18
+481,Vegetables,Regular,255.77,30.28
+482,Snacks,Premium,498.24,195.65
+483,Beverages,Regular,450.77,88.63
+484,Dairy,Premium,242.42,181.92
+485,Dairy,Premium,319.01,207.24
+486,Beverages,Premium,378.98,76.94
+487,Personal Care,Regular,36.74,142.49
+488,Bakery,Premium,449.56,65.19
+489,Vegetables,Premium,432.86,25.18
+490,Dairy,Premium,239.57,119.76
+491,Snacks,Regular,207.76,115.25
+492,Vegetables,Regular,151.02,298.69
+493,Snacks,Regular,248.8,139.44
+494,Personal Care,Regular,41.3,106.74
+495,Fruits,Regular,429.05,178.34
+496,Vegetables,Premium,37.0,35.74
+497,Dairy,Regular,177.94,288.88
+498,Vegetables,Regular,467.16,194.14
+499,Vegetables,Regular,372.9,228.9
+500,Vegetables,Premium,155.07,59.44
